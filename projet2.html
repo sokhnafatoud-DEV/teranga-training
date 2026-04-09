@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salle de Sport - TERANGA TRAINING</title>
+  <!-- Feuille de styles externe -->
+  <link rel="stylesheet" href="projet2.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <h1>TERANGA <span>TRAINING</span></h1>
+  <p>Votre salle de sport pour rester en forme</p>
+</header>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <button class="menu-toggle" id="menu-toggle" aria-label="Menu">☰ Menu</button>
+  <ul id="menu">
+    <li><a href="#accueil">Accueil</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#tarifs">Tarifs</a></li>
+    <li><a href="#galerie">Galerie</a></li>
+    <li><a href="#horaires">Horaires</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="#localisation">Localisation</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="accueil">
+  <h1>Bienvenue à<br><span>TERANGA TRAINING</span></h1>
+  <p>Musculation · Fitness · Coaching personnalisé</p>
+  <a href="#contact" class="hero-btn">Nous contacter</a>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <h2>Nos Services</h2>
+  <div class="section-line"></div>
+  <div class="services">
+    <div class="card">
+      <div class="card-icon">🏋️</div>
+      <h3>Musculation</h3>
+      <p>Équipements modernes pour sculper votre corps</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🤸</div>
+      <h3>Fitness</h3>
+      <p>Cours collectifs dynamiques et motivants</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🚴</div>
+      <h3>Cardio</h3>
+      <p>Machines professionnelles de haute gamme</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">💪</div>
+      <h3>Coaching</h3>
+      <p>Accompagnement personnalisé par nos coachs</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TARIFS ===== -->
+<section id="tarifs">
+  <h2>Tarifs</h2>
+  <div class="section-line"></div>
+  <div class="services">
+    <div class="card">
+      <div class="card-icon">📅</div>
+      <h3>Mensualité</h3>
+      <p class="prix">15 000</p>
+      <p>FCFA / mois</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">🎫</div>
+      <h3>Par séance</h3>
+      <p class="prix">1 000</p>
+      <p>FCFA / séance</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALERIE ===== -->
+<section id="galerie">
+  <h2>Galerie</h2>
+  <div class="section-line"></div>
+  <div class="gallery">
+    <img src="s1.jpg" alt="Salle de sport">
+    <img src="img2.jpg" alt="Musculation">
+    <img src="img3.jpg" alt="Fitness">
+    <img src="img4.jpg" alt="Cardio">
+  </div>
+</section>
+
+<!-- ===== HORAIRES ===== -->
+<section id="horaires">
+  <h2>Horaires</h2>
+  <div class="section-line"></div>
+  <div class="table-wrap">
+    <table>
+      <tr>
+        <th>Jour</th>
+        <th>Matin</th>
+        <th>Soir</th>
+      </tr>
+      <tr><td>Lundi</td>    <td>08h - 13h</td><td>16h30 - 23h</td></tr>
+      <tr><td>Mardi</td>    <td>08h - 13h</td><td>16h30 - 23h</td></tr>
+      <tr><td>Mercredi</td> <td>08h - 13h</td><td>16h30 - 23h</td></tr>
+      <tr><td>Jeudi</td>    <td>08h - 13h</td><td>16h30 - 23h</td></tr>
+      <tr><td>Vendredi</td> <td>08h - 13h</td><td>16h30 - 23h</td></tr>
+      <tr><td>Samedi</td>   <td>08h - 13h</td><td>16h30 - 22h</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <h2>Nous Contacter</h2>
+  <div class="section-line"></div>
+  <form id="form">
+    <label for="nom">Votre nom *</label>
+    <input type="text" id="nom" placeholder="Ex: Sokna Fatou Diagne" required>
+
+    <label for="telephone">Téléphone *</label>
+    <input type="tel" id="telephone" placeholder="Ex: 77 195 52 67" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" placeholder="Votre message..."></textarea>
+
+    <button type="submit">Envoyer via WhatsApp</button>
+    <div class="success" id="success"></div>
+  </form>
+</section>
+
+<!-- ===== LOCALISATION ===== -->
+<section id="localisation">
+  <h2>Localisation</h2>
+  <div class="section-line"></div>
+  <div class="map-wrap">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d246938.04548365294!2d-17.655063013281275!3d14.7460875!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xec10b00206c4349%3A0x5dc0421e553d78be!2sMDS%20(Mousse%20du%20S%C3%A9n%C3%A9gal)!5e0!3m2!1sfr!2ssn!4v1774829081260!5m2!1sfr!2ssn"
+      allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- ===== BOUTONS FLOTTANTS ===== -->
+<a href="https://wa.me/221771955267?text=Bonjour%20je%20veux%20des%20informations"
+   class="fab whatsapp" target="_blank" data-tip="Envoyer un WhatsApp">💬</a>
+
+<a href="tel:+221771955267" class="fab call" data-tip="Appeler maintenant">📞</a>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>© 2026 <strong>TERANGA TRAINING</strong> — Tous droits réservés</p>
+</footer>
+
+<!-- Script JavaScript externe (placé en bas pour charger après le HTML) -->
+<script src="projet2.js"></script>
+
+</body>
+</html>
